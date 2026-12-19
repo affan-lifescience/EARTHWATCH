@@ -1,4 +1,6 @@
-#EarthWatch — Environmental Intelligence & Risk Management Platform
+#EarthWatch
+
+Environmental Intelligence & Risk Management Platform
 
 EarthWatch is an independent environmental intelligence project designed to integrate climate monitoring, disaster management, environmental risk assessment, and biodiversity surveillance into a unified digital platform.
 
